@@ -1,0 +1,24 @@
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.logo-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.logo-scroll {
+  display: flex;
+  gap: 2rem;
+  animation: scrollLeft 20s linear infinite;
+}
+
+.logo-scroll img {
+  height: 60px; /* adjust size as needed */
+  flex-shrink: 0;
+}

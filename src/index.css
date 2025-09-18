@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Satoshi", sans-serif;
+  --primary-color: #358cfe;
+  --secondary-color: #f8f8f8;
+}
